@@ -1,16 +1,25 @@
 /*Maximum and Minimum elements*/
+
 #include <stdio.h>
 
 int main()
 {
-    int N, marks[N], sum = 0, product = 1;
+    int N;
 
     printf("Enter the number of students: ");
     scanf("%d", &N);
 
+    if (N <= 0)
+    {
+        printf("Invalid number of students");
+        return 0;
+    }
+
+    int marks[N];
+
     for (int i = 0; i < N; i++)
     {
-        printf("Enter the marks of the student of %dth index:", i);
+        printf("Enter the marks of student at %dth index: ", i);
         scanf("%d", &marks[i]);
     }
 
@@ -29,6 +38,9 @@ int main()
         if (max < marks[i])
             max = marks[i];
     }
-    printf("Minimum=%d\n", min);
-    printf("Maximum=%d\n", max);
+
+    printf("Minimum = %d\n", min);
+    printf("Maximum = %d\n", max);
+
+    return 0;
 }
