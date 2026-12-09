@@ -1,0 +1,24 @@
+PRACTICAL 7: OPERATORS IN C
+
+AIM
+Implement a program to perform arithmetic, relational, logical, assignment,
+increment/decrement and bitwise operations. Display results clearly.
+
+THEORY
+Operators are symbols that perform operations on operands. Arithmetic operators (+, -, *,
+/, %) perform calculations. Relational operators (<, >, <=, >=, ==, !=) compare values and
+return 1 for true or 0 for false. Logical operators (&&, ||, !) combine conditions.
+Assignment operators (=, +=, -=, *=, /=, %=) store results in variables. The increment
+(++) and decrement (--) operators increase or decrease a value by one, and they behave
+differently in prefix and postfix form.
+
+ALGORITHM
+  1. Start.
+  2. Read two integers.
+  3. Apply each category of operator.
+  4. Print the result of every operation with a label.
+  5. Stop.
+
+CONCLUSION
+The program for "Operators in C" was written, compiled and executed successfully in C, and
+the concept of arithmetic was understood and applied.

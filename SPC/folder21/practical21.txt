@@ -1,0 +1,25 @@
+PRACTICAL 21: STORAGE CLASSES: AUTO, STATIC, REGISTER, EXTERN
+
+AIM
+Experiment with auto, static, register and extern variables.
+
+THEORY
+Storage classes define the scope, lifetime and default value of variables. An auto
+variable is the default for local variables; it is created when the block is entered and
+destroyed when it ends. A static variable is initialised only once and keeps its value
+between function calls, which is useful for counters. A register variable is a request to
+store the variable in a CPU register for faster access, commonly used for loop counters,
+and its address cannot be taken.
+
+ALGORITHM
+  1. Start.
+  2. Declare an extern/global variable.
+  3. Create a function with auto and static local variables and call it several times.
+  4. Use a register variable in a loop.
+  5. Print values and observe the differences.
+  6. Stop.
+
+CONCLUSION
+The program for "Storage Classes: auto, static, register, extern" was written, compiled
+and executed successfully in C, and the concept of storage classes was understood and
+applied.

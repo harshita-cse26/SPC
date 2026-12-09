@@ -1,0 +1,25 @@
+PRACTICAL 11: SUM OF FIRST N NATURAL NUMBERS (WHILE LOOP)
+
+AIM
+Create a program using a while loop to print the sum of the first n natural numbers.
+
+THEORY
+A loop repeats a block of statements. The while loop is an entry-controlled loop: the
+condition is checked before every iteration, and the loop stops when it becomes false. The
+sum of the first n natural numbers is 1 + 2 + ... + n, and it can be calculated by keeping
+a variable sum initialised to 0 and a counter i starting at 1. In every iteration i is
+added to sum and then incremented. It is important to update the counter inside the loop,
+otherwise an infinite loop results. The answer can be verified with the formula n(n+1)/2,
+which is a useful way to check that the program is correct.
+
+ALGORITHM
+  1. Start.
+  2. Read n.
+  3. Initialise sum = 0 and i = 1.
+  4. While i <= n: sum += i; i++.
+  5. Print the sum.
+  6. Stop.
+
+CONCLUSION
+The program for "Sum of First n Natural Numbers (while loop)" was written, compiled and
+executed successfully in C, and the concept of while loop was understood and applied.

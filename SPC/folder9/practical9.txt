@@ -1,0 +1,25 @@
+PRACTICAL 9: EVALUATING EQUATIONS
+
+AIM
+Write a program to evaluate: (i) V = u + at, (ii) S = ut + (1/2)at^2, (iii) T = 2*a +
+sqrt(b) + 9c, (iv) H = sqrt(b^2 + p^2).
+
+THEORY
+Mathematical equations are converted into C expressions using operators and library
+functions. The math.h header provides sqrt() for square root and pow() for powers. Care
+must be taken with operator precedence, so brackets are used wherever needed; for example
+1/2 in integer arithmetic equals 0, so 0.5 or 1.0/2 must be written instead. The first
+equation V = u + at gives final velocity from initial velocity u, acceleration a and time
+t. The second, S = ut + (1/2)at^2, gives distance travelled.
+
+ALGORITHM
+  1. Start.
+  2. Include stdio.h and math.h.
+  3. Read the required values for each equation.
+  4. Compute V, S, T and H using the formulas.
+  5. Print the results (compile with -lm if needed).
+  6. Stop.
+
+CONCLUSION
+The program for "Evaluating Equations" was written, compiled and executed successfully in
+C, and the concept of expressions was understood and applied.

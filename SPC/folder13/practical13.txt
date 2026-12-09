@@ -1,0 +1,25 @@
+PRACTICAL 13: COUNT DIGITS AND REVERSE A NUMBER
+
+AIM
+Create a program to count the digits in a number and print the reverse of the number.
+
+THEORY
+Digit manipulation relies on two operators: the modulus operator (%) gives the last digit
+of a number, and integer division (/) by 10 removes the last digit. To count digits, the
+loop runs until the number becomes zero, increasing a counter each time. To reverse a
+number, each extracted digit is added to a reverse variable after multiplying the previous
+reverse by 10, so 123 becomes 3, then 32, then 321. Both tasks can be done in one loop.
+Special care is needed for the input 0, which has one digit, and for negative numbers,
+which may be converted to positive before processing.
+
+ALGORITHM
+  1. Start.
+  2. Read the number.
+  3. Loop: extract the last digit, build reverse = reverse*10 + digit, increment count,
+     divide number by 10.
+  4. Print digit count and reversed number.
+  5. Stop.
+
+CONCLUSION
+The program for "Count Digits and Reverse a Number" was written, compiled and executed
+successfully in C, and the concept of loops was understood and applied.

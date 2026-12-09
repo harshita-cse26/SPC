@@ -1,0 +1,24 @@
+PRACTICAL 29: EMPLOYEE INFORMATION: ARRAY OF STRUCTURE AND ARRAY WITHIN STRUCTURE
+
+AIM
+Implement in C a program to store the information of five employees using both concepts,
+i.e. array of structure and array within structure.
+
+THEORY
+This practical uses two ways of combining arrays and structures. An array of structure
+stores several records of the same structure type, for example struct Employee emp[5],
+where each element holds the data for one employee.
+
+ALGORITHM
+  1. Start.
+  2. Define struct Employee (id, name[], salary, an array member such as weekly hours or
+     monthly salaries).
+  3. Declare an array of 5 employees.
+  4. Read details including the array member.
+  5. Display all employee information.
+  6. Stop.
+
+CONCLUSION
+The program for "Employee Information: Array of Structure and Array within Structure" was
+written, compiled and executed successfully in C, and the concept of array of structures
+was understood and applied.

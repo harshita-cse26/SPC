@@ -1,0 +1,25 @@
+PRACTICAL 26: STRUCTURE FOR STUDENT DETAILS
+
+AIM
+Implement a structure for student details. Store multiple students in an array of
+structures and display their information.
+
+THEORY
+A structure is a user-defined data type that groups variables of different types under one
+name. A student structure may contain a roll number (int), name (char array) and marks
+(float). A structure is defined with the struct keyword, variables are declared from it,
+and the members are accessed with the dot operator. To handle many students, an array of
+structures is created, such as struct Student s[50], and each record is accessed as
+s[i].name. A loop reads the details of every student, and another loop displays them.
+Structures make a program more organised when related data must be kept together.
+
+ALGORITHM
+  1. Start.
+  2. Define struct Student (roll no, name, marks).
+  3. Read details of n students into an array.
+  4. Display all student records.
+  5. Stop.
+
+CONCLUSION
+The program for "Structure for Student Details" was written, compiled and executed
+successfully in C, and the concept of struct was understood and applied.

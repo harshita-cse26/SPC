@@ -1,0 +1,25 @@
+PRACTICAL 8: TERNARY OPERATOR AND TYPE CASTING
+
+AIM
+Write a program using the ternary operator to find the maximum of three numbers. Perform
+type casting between int, float and char types.
+
+THEORY
+The ternary (conditional) operator has the form condition ? value_if_true : value_if_false
+and is a compact alternative to a simple if-else statement. To find the largest of three
+numbers, two ternary expressions can be nested. Type casting converts a value from one
+data type to another. Implicit casting is done automatically by the compiler, for example
+when an int is used in a float expression.
+
+ALGORITHM
+  1. Start.
+  2. Read three numbers.
+  3. Find the maximum using nested ternary operators.
+  4. Cast int to float, float to int and int to char (and back).
+  5. Print the results.
+  6. Stop.
+
+CONCLUSION
+The program for "Ternary Operator and Type Casting" was written, compiled and executed
+successfully in C, and the concept of conditional (?:) operator was understood and
+applied.

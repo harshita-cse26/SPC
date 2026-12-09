@@ -1,0 +1,24 @@
+PRACTICAL 3: MACROS AND PREPROCESSOR DIRECTIVES
+
+AIM
+Write a program using macros and preprocessor directives. Use #define to create constants,
+include stdio.h, and demonstrate the effect of comments in the code.
+
+THEORY
+The C preprocessor runs before actual compilation and processes lines beginning with #.
+The #include directive copies the contents of a header file into the program, while
+#define creates a macro, which is a name replaced by its value (or expression) wherever it
+appears. Object-like macros are used for constants such as PI, and function-like macros
+such as SQUARE(x) work like small inline functions.
+
+ALGORITHM
+  1. Start.
+  2. Define constants (e.g. PI) and a macro (e.g. SQUARE(x)) using #define.
+  3. Use them in calculations such as area of a circle.
+  4. Add comments and show that commented code is ignored.
+  5. Print the results.
+  6. Stop.
+
+CONCLUSION
+The program for "Macros and Preprocessor Directives" was written, compiled and executed
+successfully in C, and the concept of #define constants was understood and applied.

@@ -1,0 +1,25 @@
+PRACTICAL 18: FIBONACCI, SUM OF EVENS AND BREAK/CONTINUE/GOTO
+
+AIM
+Write programs for: (a) printing the first 10 Fibonacci numbers, (b) sum of even numbers
+till N, (c) use of break, continue and goto in a loop.
+
+THEORY
+This practical combines three common tasks and the jump statements. Part (a) prints the
+first 10 Fibonacci numbers using a loop. Part (b) calculates the sum of the even numbers
+from 1 to N by testing i % 2 == 0 or by stepping the counter by 2. Part (c) demonstrates
+jump statements: break ends the nearest loop immediately, continue skips the rest of the
+current iteration and moves to the next one, and goto transfers control to a labelled
+statement elsewhere in the function.
+
+ALGORITHM
+  1. Start.
+  2. Part a: generate 10 Fibonacci numbers.
+  3. Part b: loop 1..N adding even numbers.
+  4. Part c: loop demonstrating break (exit early), continue (skip an iteration) and goto
+     (jump to a label).
+  5. Stop.
+
+CONCLUSION
+The program for "Fibonacci, Sum of Evens and break/continue/goto" was written, compiled
+and executed successfully in C, and the concept of loops was understood and applied.

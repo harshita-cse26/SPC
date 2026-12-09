@@ -1,0 +1,25 @@
+PRACTICAL 16: STAR PATTERNS
+
+AIM
+Write a program to print the following patterns: (a) a left-aligned right triangle of
+stars with 6 rows (1 to 6 stars), and (b) the same triangle right-aligned/pyramid style
+with 6 rows.
+
+THEORY
+Pattern programs use nested loops: the outer loop controls the rows and the inner loop
+controls what is printed in each row. In the first pattern the number of stars in row i is
+equal to i, so the inner loop runs from 1 to i. In the second pattern each row has leading
+spaces so the stars appear right-aligned. For n rows, row i needs (n - i) spaces followed
+by i stars, and each star is printed followed by a space for a neat shape. A printf("\n")
+after the inner loop moves the output to the next line.
+
+ALGORITHM
+  1. Start.
+  2. Pattern a: outer loop for rows, inner loop prints i stars.
+  3. Pattern b: inner loops print (n - i) spaces then i stars.
+  4. Print a newline after each row.
+  5. Stop.
+
+CONCLUSION
+The program for "Star Patterns" was written, compiled and executed successfully in C, and
+the concept of nested for loops was understood and applied.

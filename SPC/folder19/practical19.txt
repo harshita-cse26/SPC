@@ -1,0 +1,25 @@
+PRACTICAL 19: PRIME NUMBERS BETWEEN INTERVALS (USING FUNCTION)
+
+AIM
+Write a program to display prime numbers between two intervals using a function.
+
+THEORY
+A function is a named block of code that performs one task and can be called many times,
+which makes a program modular and easier to debug. A function has a prototype
+(declaration), a definition and a call. A prime number is greater than 1 and divisible
+only by 1 and itself. The function isPrime(n) returns 1 if n is prime and 0 otherwise; it
+checks divisibility from 2 up to the square root of n, which is more efficient than
+checking up to n - 1.
+
+ALGORITHM
+  1. Start.
+  2. Read lower and upper limits.
+  3. Define int isPrime(int n).
+  4. Loop through the interval calling isPrime().
+  5. Print all primes found.
+  6. Stop.
+
+CONCLUSION
+The program for "Prime Numbers Between Intervals (using Function)" was written, compiled
+and executed successfully in C, and the concept of user-defined functions was understood
+and applied.

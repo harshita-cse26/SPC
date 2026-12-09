@@ -1,0 +1,25 @@
+PRACTICAL 20: USER-DEFINED FUNCTIONS: FACTORIAL, PRIME, SWAP
+
+AIM
+Write user-defined functions for (a) calculating factorial, (b) checking a prime number,
+and (c) swapping two numbers.
+
+THEORY
+This practical uses three user-defined functions. The factorial of n (n!) is the product
+of all integers from 1 to n, with 0! equal to 1; it can be written with a loop or
+recursively. The prime-check function returns whether a number has no divisor other than 1
+and itself. The swap function exchanges two values and demonstrates the difference between
+call by value and call by reference: passing the values themselves changes only copies, so
+pointers (int *a, int *b) must be passed so that the original variables in main() are
+modified. A temporary variable is used to hold one value during the exchange.
+
+ALGORITHM
+  1. Start.
+  2. Define factorial(), isPrime() and swap(int*, int*).
+  3. In main(), read inputs and call each function.
+  4. Print the factorial, prime status and values before/after swapping.
+  5. Stop.
+
+CONCLUSION
+The program for "User-defined Functions: Factorial, Prime, Swap" was written, compiled and
+executed successfully in C, and the concept of functions was understood and applied.

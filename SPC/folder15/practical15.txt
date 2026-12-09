@@ -1,0 +1,25 @@
+PRACTICAL 15: SWITCH-CASE: VOWEL/CONSONANT AND POSITIVE/NEGATIVE/ZERO
+
+AIM
+Write programs using the switch case statement: (i) check whether an input alphabet is a
+vowel or consonant, (ii) check whether a number is positive, negative or zero.
+
+THEORY
+The switch statement compares one expression against several constant case labels. For
+checking a vowel, the input character is first converted to lowercase using tolower() from
+ctype.h, and the cases a, e, i, o and u are written together so they share one block
+(called fall-through, since there is no break between them). The default case handles
+consonants; a check that the input is an alphabet is also useful.
+
+ALGORITHM
+  1. Start.
+  2. Part (i): read a character, switch on it with vowel cases falling through, default is
+     consonant.
+  3. Part (ii): read a number, switch on (num > 0) / (num < 0) / else zero.
+  4. Print the result.
+  5. Stop.
+
+CONCLUSION
+The program for "switch-case: Vowel/Consonant and Positive/Negative/Zero" was written,
+compiled and executed successfully in C, and the concept of switch-case was understood and
+applied.

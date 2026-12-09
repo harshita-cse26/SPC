@@ -1,0 +1,25 @@
+PRACTICAL 22: ARRAY OF MARKS AND MATRIX ADDITION
+
+AIM
+Create a program to store marks of students in an array, calculate total, average, and
+find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+THEORY
+An array stores several values of the same type in consecutive memory locations, accessed
+by an index starting from 0. The marks of n students are read into a one-dimensional array
+and processed in a loop: the total is the sum of all elements, the average is total
+divided by n (stored as float), and the highest and lowest marks are found by comparing
+each element with a running maximum and minimum. A two-dimensional array is organised in
+rows and columns and is accessed as a[i][j].
+
+ALGORITHM
+  1. Start.
+  2. Read n and the marks into an array.
+  3. Compute total, average, highest and lowest.
+  4. Read two matrices into 2D arrays.
+  5. Add corresponding elements and print the result matrix.
+  6. Stop.
+
+CONCLUSION
+The program for "Array of Marks and Matrix Addition" was written, compiled and executed
+successfully in C, and the concept of 1d and 2d arrays was understood and applied.

@@ -1,0 +1,25 @@
+PRACTICAL 2: HELLO, C! PROGRAM WITH COMMENTS
+
+AIM
+Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment
+with the main() function and basic syntax, then compile and run.
+
+THEORY
+A C program is made of a preprocessor section, the main() function and statements ending
+with semicolons. The printf() function from the stdio.h library sends formatted text to
+the screen. Comments are notes written for the programmer and are ignored by the compiler;
+a single-line comment starts with // and a multi-line comment is placed between /* and */.
+
+ALGORITHM
+  1. Start.
+  2. Include stdio.h.
+  3. Write comments describing the program.
+  4. Define int main() and print "Hello, C!" using printf().
+  5. Return 0 and experiment with variations of main().
+  6. Compile and run.
+  7. Stop.
+
+CONCLUSION
+The program for "Hello, C! Program with Comments" was written, compiled and executed
+successfully in C, and the concept of single-line (//) and multi-line (/* */) comments was
+understood and applied.

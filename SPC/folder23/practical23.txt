@@ -1,0 +1,25 @@
+PRACTICAL 23: FIND DUPLICATES IN AN ARRAY
+
+AIM
+Given an array of integers, find all the duplicates in the array.
+
+THEORY
+Finding duplicates means identifying values that appear more than once in an array. The
+simple method uses two nested loops: the outer loop picks an element at index i, and the
+inner loop compares it with all the elements after it (index j greater than i). If two
+elements are equal, that value is a duplicate. To avoid printing the same duplicate
+repeatedly when it appears three or more times, a flag or a check against the already-
+reported values is kept. This method takes O(n^2) time. A faster alternative is to sort
+the array first, or to use a frequency array when the values lie in a small range, which
+gives a linear-time solution.
+
+ALGORITHM
+  1. Start.
+  2. Read the array.
+  3. Compare each element with the elements after it.
+  4. Print each duplicate value once (track already reported values).
+  5. Stop.
+
+CONCLUSION
+The program for "Find Duplicates in an Array" was written, compiled and executed
+successfully in C, and the concept of arrays was understood and applied.

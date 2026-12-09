@@ -1,0 +1,25 @@
+PRACTICAL 17: MULTIPLICATION TABLE PATTERN
+
+AIM
+Write a program to print a 6x6 number pattern where row i contains multiples of i (1 2 3 4
+5 6 / 2 4 6 8 10 12 / ... / 6 12 18 24 30 36).
+
+THEORY
+This program prints a multiplication-table style square pattern. Two nested for loops are
+used: the outer loop variable i represents the row number from 1 to 6, and the inner loop
+variable j represents the column number from 1 to 6. Each value printed is the product i *
+j, so row 1 shows 1 to 6, row 2 shows the multiples of 2, and so on until row 6 shows the
+multiples of 6, ending with 36. Using a width specifier such as %4d in printf aligns the
+numbers in neat columns even when some are two-digit numbers. The main diagonal of the
+output contains the perfect squares 1, 4, 9, 16, 25 and 36.
+
+ALGORITHM
+  1. Start.
+  2. Outer loop i = 1 to 6.
+  3. Inner loop j = 1 to 6, print i*j.
+  4. Newline after each row.
+  5. Stop.
+
+CONCLUSION
+The program for "Multiplication Table Pattern" was written, compiled and executed
+successfully in C, and the concept of nested loops was understood and applied.

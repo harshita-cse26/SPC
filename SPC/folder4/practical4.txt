@@ -1,0 +1,25 @@
+PRACTICAL 4: INPUT AND FORMATTED OUTPUT OF STUDENT DETAILS
+
+AIM
+Write a C program to take user input of name, age and marks in three subjects. Print the
+details in a formatted way.
+
+THEORY
+Programs become useful when they accept data from the user. The scanf() function reads
+values from the keyboard according to format specifiers: %d for int, %f for float, %c for
+char and %s for strings. For variables other than strings, the address-of operator & must
+be placed before the variable name. The printf() function displays output, and width and
+precision (for example %5d or %.2f) allow results to be aligned in a neat table. A name is
+stored in a character array.
+
+ALGORITHM
+  1. Start.
+  2. Declare variables for name, age and three marks.
+  3. Read the values using scanf().
+  4. Compute total and percentage.
+  5. Print all details in a neat, formatted layout.
+  6. Stop.
+
+CONCLUSION
+The program for "Input and Formatted Output of Student Details" was written, compiled and
+executed successfully in C, and the concept of scanf() was understood and applied.

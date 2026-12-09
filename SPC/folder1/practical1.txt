@@ -1,0 +1,23 @@
+PRACTICAL 1: COMPILER SETUP AND HELLO WORLD
+
+AIM
+Install a C compiler (GCC / Code::Blocks), set up the IDE, then compile and run the first
+"Hello, World!" program. Understand program structure, preprocessor and the compilation
+flow.
+
+THEORY
+C is a general-purpose, structured programming language. To run a C program, a compiler
+such as GCC translates the human-readable source code into machine code.
+
+ALGORITHM
+  1. Start.
+  2. Install GCC or Code::Blocks and verify with gcc --version.
+  3. Create a new file and write the Hello, World! program.
+  4. Compile: gcc file.c -o file.
+  5. Run the executable and observe the output.
+  6. Note the stages: preprocessing -> compilation -> assembly -> linking.
+  7. Stop.
+
+CONCLUSION
+The program for "Compiler Setup and Hello World" was written, compiled and executed
+successfully in C, and the concept of program structure was understood and applied.

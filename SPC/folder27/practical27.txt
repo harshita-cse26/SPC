@@ -1,0 +1,25 @@
+PRACTICAL 27: ADD TWO DISTANCES (FEET AND INCHES)
+
+AIM
+Create a program to add two distances in feet and inches using the concept of structures.
+
+THEORY
+A structure can be used to represent a distance in the form of feet and inches. The
+structure Distance has two members, feet and inch. To add two distances, the feet are
+added together and the inches are added together separately. Since 12 inches make 1 foot,
+if the total inches become 12 or more, the extra feet are obtained by dividing the inches
+by 12 and the remaining inches by the modulus operator, so 5 ft 9 in plus 3 ft 8 in gives
+9 ft 5 in. A third structure variable holds the result. Using structures keeps the related
+values together and makes passing them to functions easy.
+
+ALGORITHM
+  1. Start.
+  2. Define struct Distance {feet, inch}.
+  3. Read two distances.
+  4. Add feet and inches; if inches >= 12, convert to feet and reduce inches.
+  5. Print the sum.
+  6. Stop.
+
+CONCLUSION
+The program for "Add Two Distances (feet and inches)" was written, compiled and executed
+successfully in C, and the concept of struct was understood and applied.

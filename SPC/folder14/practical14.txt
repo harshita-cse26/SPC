@@ -1,0 +1,25 @@
+PRACTICAL 14: FIBONACCI SERIES
+
+AIM
+Implement a program to generate the Fibonacci series.
+
+THEORY
+The Fibonacci series is a sequence in which each number is the sum of the previous two
+numbers, starting with 0 and 1: 0, 1, 1, 2, 3, 5, 8, 13, and so on. It appears in nature,
+algorithms, and mathematics. The program uses a loop and three variables: first, second
+and next. In each iteration, next is calculated as first + second, then first takes the
+value of second, and second takes the value of next. The number of terms to be printed is
+taken from the user. The series can also be generated using recursion, but the iterative
+loop approach is faster and uses less memory.
+
+ALGORITHM
+  1. Start.
+  2. Read the number of terms n.
+  3. Initialise first = 0 and second = 1.
+  4. Print terms, computing next = first + second each time.
+  5. Update first and second.
+  6. Stop.
+
+CONCLUSION
+The program for "Fibonacci Series" was written, compiled and executed successfully in C,
+and the concept of loops was understood and applied.

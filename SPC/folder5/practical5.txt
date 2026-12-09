@@ -1,0 +1,24 @@
+PRACTICAL 5: VARIABLES, CONSTANTS, NAMING CONVENTIONS AND SCOPE
+
+AIM
+Declare variables of different types (int, float, char) and constants. Assign values and
+print them. Experiment with naming conventions and scope.
+
+THEORY
+A variable is a named memory location whose value can change, while a constant keeps a
+fixed value, declared using the const keyword or #define. Basic data types include int for
+whole numbers, float for decimal numbers and char for single characters. Identifiers must
+start with a letter or underscore, can contain letters, digits and underscores, cannot be
+a keyword and are case sensitive.
+
+ALGORITHM
+  1. Start.
+  2. Declare int, float and char variables and a const.
+  3. Assign and print the values.
+  4. Declare a global and a local variable with the same name to show scope.
+  5. Print and observe which value is used.
+  6. Stop.
+
+CONCLUSION
+The program for "Variables, Constants, Naming Conventions and Scope" was written, compiled
+and executed successfully in C, and the concept of int was understood and applied.

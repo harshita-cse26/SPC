@@ -1,0 +1,25 @@
+PRACTICAL 24: MATRIX MULTIPLICATION
+
+AIM
+Create a program to multiply two matrices using multi-dimensional arrays.
+
+THEORY
+Matrix multiplication is possible only when the number of columns of the first matrix (A,
+size r1 x c1) is equal to the number of rows of the second matrix (B, size r2 x c2), that
+is c1 = r2. The product C has size r1 x c2. Each element c[i][j] is the sum of the
+products of the elements of row i of A with the elements of column j of B, calculated as
+c[i][j] = c[i][j] + a[i][k] * b[k][j] for k from 0 to c1 - 1. Three nested loops are
+required, and every element of the result matrix must be initialised to 0 before
+accumulation.
+
+ALGORITHM
+  1. Start.
+  2. Read dimensions and both matrices.
+  3. Check that columns of A equal rows of B.
+  4. Compute C[i][j] += A[i][k] * B[k][j].
+  5. Print the product matrix.
+  6. Stop.
+
+CONCLUSION
+The program for "Matrix Multiplication" was written, compiled and executed successfully in
+C, and the concept of 2d arrays was understood and applied.
